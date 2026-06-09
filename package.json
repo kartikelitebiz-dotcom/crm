@@ -1,0 +1,19 @@
+{
+  "name": "crm",
+  "version": "1.0.0",
+  "description": "CRM application with Vercel Web Analytics",
+  "main": "cutframe_aura_purple_v2.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML - no build required'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "keywords": [
+    "crm",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT"
+}
